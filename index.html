@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>AI Resume Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>AI Resume Analyzer</h1>
+      <p>Compare your resume with a job description.</p>
+    </header>
+
+    <form id="analyzerForm">
+      <label for="resume">Resume Content</label>
+      <textarea id="resume" rows="8" required
+        placeholder="Paste your resume content here...">
+      </textarea>
+
+      <label for="jobDescription">Job Description</label>
+      <textarea id="jobDescription" rows="6" required
+        placeholder="Paste the job requirements here...">
+      </textarea>
+
+      <button id="analyzeBtn" type="submit">
+        Analyze Resume
+      </button>
+    </form>
+
+    <p id="status" role="status"></p>
+
+    <section id="result" hidden>
+      <h2>Analysis Result</h2>
+
+      <div class="score-card">
+        <h3>Estimated Match Score</h3>
+        <strong id="score"></strong>
+        <div class="progress">
+          <div id="progressFill"></div>
+        </div>
+      </div>
+
+      <h3>Matching Skills</h3>
+      <div id="matchingSkills" class="tags"></div>
+
+      <h3>Missing Skills</h3>
+      <div id="missingSkills" class="tags"></div>
+
+      <h3>Strengths</h3>
+      <ul id="strengths"></ul>
+
+      <h3>Improvement Suggestions</h3>
+      <ul id="improvements"></ul>
+
+      <h3>Summary</h3>
+      <p id="summary"></p>
+
+      <small>AI-generated estimate for learning purposes.</small>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
